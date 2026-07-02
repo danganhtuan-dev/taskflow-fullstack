@@ -1,0 +1,19 @@
+{
+  "name": "taskflow-fullstack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TaskFlow",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "seed": "npm run seed --prefix backend",
+    "build": "npm run build --prefix frontend",
+    "check": "find backend/src -name \"*.js\" -print0 | xargs -0 -n1 node --check && npm run build",
+    "smoke": "NODE_ENV=test node -e \"require('./backend/src/app'); require('./backend/src/docs/openapi'); console.log('Backend smoke check OK')\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
