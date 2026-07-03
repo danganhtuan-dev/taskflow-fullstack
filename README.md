@@ -2,6 +2,18 @@
 
 Dự án quản lý dự án và công việc, dùng NodeJS, Express, MongoDB, JWT ở backend và React + Vite ở frontend.
 
+## Live Demo
+
+Frontend: https://demo.tuan.website  
+Backend API: https://taskflow-backend-ry76.onrender.com  
+API Health: https://taskflow-backend-ry76.onrender.com/api/health
+
+## Tài khoản demo
+
+Admin: admin@taskflow.local / 123456  
+Manager: manager@taskflow.local / 123456  
+Member: member@taskflow.local / 123456
+
 ## Chức năng chính
 
 - Đăng ký, đăng nhập, xác thực JWT.
@@ -73,15 +85,6 @@ Mở trình duyệt:
 Frontend: http://localhost:5173
 Backend:  http://localhost:5000
 Tài liệu API: http://localhost:5000/api/docs
-```
-
-## Tài khoản demo
-
-```txt
-Quản trị viên: admin@taskflow.local / 123456
-Quản lý:       manager@taskflow.local / 123456
-Thành viên:    member@taskflow.local / 123456
-Thiết kế:      designer@taskflow.local / 123456
 ```
 
 Tài khoản `designer@taskflow.local` có vai trò Thành viên, dùng để kiểm tra nhiều thành viên trong cùng dự án.
