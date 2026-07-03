@@ -12,7 +12,10 @@ API Health: https://taskflow-backend-ry76.onrender.com/api/health
 
 Admin: admin@taskflow.local / 123456  
 Manager: manager@taskflow.local / 123456  
-Member: member@taskflow.local / 123456
+Member: member@taskflow.local / 123456  
+Designer: designer@taskflow.local / 123456  
+
+Tài khoản `designer@taskflow.local` có vai trò Thành viên, dùng để kiểm tra nhiều thành viên trong cùng dự án.
 
 ## Chức năng chính
 
@@ -86,8 +89,6 @@ Frontend: http://localhost:5173
 Backend:  http://localhost:5000
 Tài liệu API: http://localhost:5000/api/docs
 ```
-
-Tài khoản `designer@taskflow.local` có vai trò Thành viên, dùng để kiểm tra nhiều thành viên trong cùng dự án.
 
 ### Quản trị viên
 
