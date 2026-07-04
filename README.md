@@ -5,9 +5,7 @@ Dự án quản lý dự án và công việc, dùng NodeJS, Express, MongoDB, J
 ## Live Demo
 
 Frontend: https://demo.tuan.website  
-Backend API: https://taskflow-backend-ry76.onrender.com  
-API Health: https://taskflow-backend-ry76.onrender.com/api/health
-
+Backend API: https://taskflow-backend-ry76.onrender.com/api/docs
 ## Tài khoản demo
 
 Admin: admin@taskflow.local / 123456  
